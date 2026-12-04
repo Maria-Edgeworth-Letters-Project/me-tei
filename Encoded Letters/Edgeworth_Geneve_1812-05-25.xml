@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://raw.githubusercontent.com/Maria-Edgeworth-Letters-Project/me-tei/refs/heads/main/melp.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://raw.githubusercontent.com/Maria-Edgeworth-Letters-Project/me-tei/refs/heads/main/melp_odd.rng" type="application/xml"​​ schematypens="http://relaxng.org/ns/structure/1.0"
+    ?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Letter from Richard Lovell Edgeworth and Maria Edgeworth to Étienne Dumont, May 25, 1812</title>
+            <author>Richard Lovell Edgeworth and Maria Edgeworth</author>
+            <editor/>
+            <sponsor>
+               <orgName>Maria Edgeworth Letters Project</orgName>
+            </sponsor>
+            <sponsor>Texas A &amp;M University, University of Tennessee, Wake Forest University,
+               Xavier University of Louisiana, Southern Methodist University</sponsor>
+            <principal>Susan Egenolf, Meredith Hale, Hilary Havens, Jessica Richard, and Robin
+               Runia</principal>
+            <respStmt>
+               <resp>Transcription and coding by</resp>
+               <persName>Hilary Havens</persName>
+            </respStmt>
+         </titleStmt>
+         <editionStmt>
+            <edition>First digital edition in TEI,<date when="2026-12-03">December 3, 2026</date>
+            </edition>
+            <respStmt>
+               <orgName type="naf" ref="https://d-nb.info/gnd/5075238-8"> Bibliothèques municipales
+                  de la Ville de Genève</orgName>
+               <resp> photos include: Edgeworth_Geneve_1812-05-25_page01.jpg,
+                  Edgeworth_Geneve_1812-05-25_page02.jpg,
+                  Edgeworth_Geneve_1812-05-25_page03.jpg,
+                  Edgeworth_Geneve_1812-05-25_page04.jpg,
+                  Edgeworth_Geneve_1812-05-25_page05.jpg,
+                  Edgeworth_Geneve_1812-05-25_page06.jpg,
+                  Edgeworth_Geneve_1812-05-25_page07.jpg</resp>
+            </respStmt>
+         </editionStmt>
+         <publicationStmt>
+            <authority>Maria Edgeworth Letters Project</authority>
+            <date>2022</date>
+            <availability>
+               <p>Reproduced by courtesy of the <orgName ref="https://d-nb.info/gnd/5075238-8"
+                     >Bibliothèques municipales de la Ville de Genève</orgName>
+               </p>
+               <licence target="https://creativecommons.org/licenses/by/4.0/">Distributed under a
+                  Creative Commons Attribution 4.0 (CC BY 4.0) Unported License</licence>
+            </availability>
+            <idno>Edgeworth_Geneve_1812-05-25</idno>
+         </publicationStmt>
+         <seriesStmt>
+            <title>Maria Edgeworth Letters Project</title>
+         </seriesStmt>
+         <sourceDesc>
+            <msDesc xml:lang="en">
+               <msIdentifier>
+                  <repository>Bibliothèques municipales de la Ville de Genève</repository>
+               </msIdentifier>
+               <head>Letter from <persName ref="./Personography.xml#EdgeR1">
+                     <forename>Richard Lovell</forename>
+                     <surname>Edgeworth</surname>
+                     <date>1744-1817</date>
+                     <idno type="VIAF">66511092</idno>
+               </persName> and <persName ref="./Personography.xml#EdgeM1">Maria Edgeworth</persName> to <persName ref="./Personography.xml#DumoE1">Étienne
+                     Dumont</persName>, <date when="1812-05-25">May 25, 1812</date>
+               </head>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <p>Edgeworth’s spelling and punctuation are retained in transcription, including
+               non-standard spelling, line breaks, and hyphenation of words. The long s and
+               ligatured forms are silently emended.</p>
+         </editorialDecl>
+      </encodingDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <persName ref="./Personography.xml#EdgeR1">Richard Lovell Edgeworth</persName>
+               <persName ref="./Personography.xml#EdgeM1">Maria Edgeworth</persName>
+            </correspAction>
+            <correspAction type="received">
+               <persName ref="./Personography.xml#DumoE1"> Étienne Dumont</persName>
+            </correspAction>
+         </correspDesc>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2021-01-01" who="Id_who"
+            ><!--Brief description of what you did here.--></change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div type="letter">
+            <pb n="1" facs="Edgeworth_Geneve_1812-05-25_page01.jpg"/>
+            <opener>
+               <dateline>
+                  <placeName ref="./Placeography.xml#Edgeworthstown_IE">Edgeworthstown</placeName> <placeName ref="./Placeography.xml#IE">Ireland</placeName>
+                  <date when="1812-05-25">25 - May. 1812.</date> midi 20' 5"<lb/></dateline></opener>
+            <p>Ten minutes have not elapsed since<lb/>
+               I read your letter and I sit down with<lb/>
+               great pleasure to acknowledge it.<lb/>
+               I perceive that you feel the want<lb/>
+               which other great men have felt <choice><orig>be-<lb/>
+                     fore</orig><reg>before</reg></choice> you; the want of some equal
+               to urge you when you droop and<lb/>
+               what is of still greater importance<lb/>
+               to restrain you when you stretch<lb/>
+               your exertions beyond what is<lb/>
+               healthful to the mind &amp; body.</p>
+               <p><persName ref="./Personography.xml#EdgeM1">Maria</persName> complains as you do<lb/>
+               with great truth of timidity -<lb/>
+                  and she says, that if I <del/><add>had not been</add> near<lb/>
+                  her she would have frequently <choice><orig>a-<lb/>
+                        bandoned</orig><reg>abandoned</reg></choice> what she had begun -</p>
+                  <p>In the prefaces however which I<lb/>
+                  have written to her different <choice><orig>publica-<lb/>
+                        tions</orig><reg>publications</reg></choice> I have taken care to point out<lb/>
+                  that she has never been precipitate<lb/>
+                     But why you should be doubtful<lb/>
+            
+              <pb n="2" facs="Edgeworth_Geneve_1812-05-25_page02.jpg"/>
+                     of your powers I cannot conceive.<lb/>
+               In the fairy tales <title ref="./Workography.xml#Fortu1">Fortunatus</title> meets a<lb/>
+                     man tying his legs to enable him<lb/>
+                     to catch a hare; because without<lb/>
+                     such a precaution he could not<lb/>
+                     prevent himself from outrunning<lb/>
+                     the object of his pursuit - Perhaps<lb/>
+                     a similar fear ties you up to a<lb/>
+                     constricted form of writing -<lb/>
+                     Now from your letters nothing<lb/>
+                     appears more clearly than that<lb/>
+                     your unfettered exertions would<lb/>
+                     succeed popularly as your castigated<lb/>
+                     writings have secured your fame<lb/>
+                     with those who are capable of being<lb/>
+                     convinced. -</p>
+            <p>I urge you again and again to<lb/>
+               write to a popular book on political<lb/>
+               economy - Fools and knaves cannot<lb/>
+               believe that an author may perfectly<lb/>
+               wish &amp; hope to be of service to man<lb/>
+               -kind yet as we know and feel the<lb/>
+               contrary we ought to act up to<lb/>
+               our principles - Something of this<lb/>
+               
+               <pb n="3" facs="Edgeworth_Geneve_1812-05-25_page03.jpg"/>
+               sort is done by you to the public - In<lb/>
+               our humble sphere we have endeavoured<lb/>
+               to popularise a few useful truths &amp;<lb/>
+               our bookseller (who knows best) tells<lb/>
+               us that we have in some degree<lb/>
+               succeeded - By the bye, we have<lb/>
+               requested <persName ref="./Personography.xml#MileJ1">M<hi rend="superscript">r</hi> Myles</persName> (<persName ref="./Personography.xml#JohnJ1"><choice><orig>Johnston</orig><reg>Johnson</reg></choice></persName>, &amp; <placeName ref="./Placeography.xml#St-Pauls-Churchyard_ENK">S<hi rend="superscript">t</hi> Pauls <unclear>Chy<hi rend="superscript">d</hi></unclear></placeName>)<lb/>
+               to send you the octavo edition of<lb/>
+               <title ref="./Workography.xml#Profe1"><del>Professionable</del><add>Professional</add> Education</title> in the<lb/>
+               title page of which it is said to be<lb/>
+               <hi rend="underline">improved</hi> - that it is improved<lb/>
+               you well know for the improvements<lb/>
+               are your own. <persName ref="./Personography.xml#EdgeM1">Maria</persName> has also<lb/>
+               desired that her <title ref="./Workography.xml#Taleo1">last Volumes of<lb/>
+                  tales</title> should be sent to <persName ref="./Personography.xml#WellC1">Lady<lb/>
+                     Wellington</persName> (our relation) and to you<lb/>
+               before they are actually published.</p>
+            <p>The tantalizing hopes, which you have<lb/>
+               you have given us of a visit, just throw a<lb/>
+               gleam of sunshine on our path,<lb/>
+               but according to the inscrutable<lb/>
+               laws of our nature they do not<lb/>
+               raise our expectations as high<lb/>
+               as they were wont to do. -<lb/>
+               1 We shall be at home in July and in August<lb/>
+               2. In <del>that month</del><add>July</add>the weather is<lb/>
+               usually rainy -<lb/>
+               
+                  <pb n="4" facs="Edgeworth_Geneve_1812-05-25_page04.jpg"/>
+               3 - We have a large well informed family<lb/>
+               4. They all long to have you here, not to<lb/>
+               gaze at you as folk gaze at <persName ref="./Personography.xml#ByroG1">L<hi rend="superscript">d</hi> Byron</persName>
+               but to enjoy your society -<lb/>
+               5. You will really have leisure, and<lb/>
+               you will be your own master to<lb/>
+               work or to be idle -<lb/>
+               6<hi rend="superscript">th</hi>. There are no sights animate or<lb/>
+               inanimate to which you must<lb/>
+               be dragged out of civility -<lb/>
+               7<hi rend="superscript">th</hi>. We have no work on hand to<lb/>
+               torment you with -<lb/>
+               8<hi rend="superscript">th</hi>. We, i-e- <persName ref="./Personography.xml#EdgeF2">my wife</persName> my daughter <persName ref="./Personography.xml#EdgeM1">Maria</persName><lb/>
+               and myself, feel for you a great<lb/>
+               deal more for you than respect and esteem -</p>
+            <p>You kindly ask for <persName ref="./Personography.xml#EdgeC1">Sneyd,</persName>!<lb/>
+               He follows his profession with<lb/>
+               steady assiduity and is fully aware<lb/>
+               of the slow progresss which lawyers<lb/>
+               must submit to in advancing<lb/>
+               to eminence -</p>
+            <p>He is very much improved in<lb/>
+               general knowledge &amp; eloquence &amp;<lb/>
+               in his conduct as a son brother<lb/>
+               &amp; as a gentleman he is every thing<lb/>
+               my fondest heart could wish.<lb/>
+
+               <pb n="5" facs="Edgeworth_Geneve_1812-05-25_page05.jpg"/>
+               He lives in the best society without<lb/>
+               dissipation and has obtained not<lb/>
+               only the notice but the friendship<lb/>
+               of the highest &amp; best men of his <choice><orig>pro-<lb/>
+                     -fession</orig><reg>profession</reg></choice> both on the Bench &amp; at the<lb/>
+               Bar - so that there are reasonable<lb/>
+               hopes of his ultimately succeeding in<lb/>
+               his profession. -</p>
+            <p>As to politicks I am so far <choice><orig>re-<lb/>
+               -moved</orig><reg>removed</reg></choice> from the scene of action<lb/>
+               that I see dimly - but nothing<lb/>
+               that has lately happened makes me<lb/>
+               think that the present spindle <choice><orig>shankd</orig><reg>shanked</reg></choice><lb/>
+               administration can stand long<lb/>
+               The modern <persName ref="./Personography.xml#MainF1">Maintenon</persName> has not<lb/>
+               the clergy, or at least clergy of the<lb/>
+               same sort, to subdue the <persName ref="./Personography.xml#Georg1" cert="high">Princes</persName><lb/>
+               mind - Ennui will in time<lb/>
+               spread to <placeName ref="./Placeography.xml#Manchester-Square_ENK">Manchester Square</placeName> -<lb/>
+               - <quote>"And like a lowborn mist will blot the sun"</quote><lb/>
+               then all will change -</p>
+               <p><persName ref="./Personography.xml#EdgeM1">Maria's</persName> <title ref="./Workography.xml#Absen1"><hi rend="underline">"Absentee"</hi></title> will by this<lb/>
+               time have reached your hands. I<lb/>
+                  hope <add>tho'</add> <persName ref="./Personography.xml#LansH1">Lord Lansdowne</persName> <del>will not</del><lb/>
+               
+                  <pb n="6" facs="Edgeworth_Geneve_1812-05-25_page06.jpg"/>
+               <add>must be an absentee yet that he will not</add>
+                  permit himself to be a stranger to-<lb/>
+                  his fine estates - and that he-<lb/>
+                  will if he comes to <placeName ref="./Placeography.xml#IE">Ireland</placeName> perform-<lb/>
+                  his promise of coming here-</p>
+            <p hand="./Personography.xml#EdgeM1"><persName ref="./Personography.xml#EdgeR1">My father</persName> desires me to finish his<lb/>
+                  letter to you my dear Sir - but I can add nothing<lb/>
+                  to what he has said, - I could only weaken the impression</p>
+            <closer hand="./Personography.xml#EdgeM1"><persName ref="./Personography.xml#EdgeM1">Maria</persName> and <persName ref="./Personography.xml#EdgeR1">Richard Lovell Edgeworth</persName><lb/></closer>
+            
+            <pb n="7" facs="Edgeworth_Geneve_1812-05-25_page07.jpg"/>
+            <address>
+               <addrLine>A monsieur</addrLine>
+               <addrLine><persName ref="./Personography.xml#DumoE1">Monsieur Dumont</persName></addrLine>
+            </address>
+         </div>
+      </body>
+      <back/>
+   </text>
+</TEI>
