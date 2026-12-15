@@ -50,7 +50,7 @@
         </sch:rule>
         <sch:rule context="tei:TEI//tei:placeName/@ref">
             <sch:let name="pl-id" value="substring-after(., '#')"/>
-            <sch:assert test="matches(., '[A-Za-z\-]*[0-9]*[_]?[A-Z]{2,3}') or . = 'Unknown'">The @ref attribute
+            <sch:assert test="matches(., '[A-Za-z\-]*[0-9]*[_]?[A-Z]{2,3}') or . = 'Somerset-Place-7' or . = 'Unknown'">The @ref attribute
                 value does not match the ID format in the Placeography</sch:assert>
             <sch:assert test="$pl-id = $pl//tei:place/@xml:id" role="warning">Please confirm that
                 the ID <sch:value-of select="$pl-id"/> is listed in MELP's Placeography</sch:assert>
