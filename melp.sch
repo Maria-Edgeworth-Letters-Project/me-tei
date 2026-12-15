@@ -24,7 +24,7 @@
         <sch:rule context="(tei:placeName | tei:persName | tei:title)/@ref">
             <sch:let name="parentName" value="name(..)"/>
             <sch:let name="ography" value="$ographyMap($parentName)"/>
-            <sch:assert test="starts-with(., concat('./', $ography, '.xml#')) or matches(., 'Unknown')">@ref attributes on a
+            <sch:assert test="starts-with(., concat('./', $ography, '.xml#')) or . = 'Unknown'">@ref attributes on a
                 &lt;<sch:value-of select="$parentName"/>&gt; element must begin with a hash and
                 reference to the <sch:value-of select="$ography"/> file</sch:assert>
         </sch:rule>
@@ -43,21 +43,21 @@
         <!-- tests -->
         <sch:rule context="tei:TEI//tei:persName/@ref">
             <sch:let name="pe-id" value="substring-after(., '#')"/>
-            <sch:assert test="matches(., '[A-Z][A-Za-z]{3,4}[1-9][0-9]?') or . = 'Unknown'">The @ref attribute
+            <sch:assert test="matches(., '[A-Z][A-Za-z]{3,4}[1-9][0-9]?') or $pe-id = 'Unknown'">The @ref attribute
                 value does not match the ID format in the Personography</sch:assert>
             <sch:assert test="$pe-id = $pe//tei:person/@xml:id  or $pe-id = $pe//tei:personGrp/@xml:id" role="warning">Please confirm that
                 the ID <sch:value-of select="$pe-id"/> is listed in MELP's Personography</sch:assert>
         </sch:rule>
         <sch:rule context="tei:TEI//tei:placeName/@ref">
             <sch:let name="pl-id" value="substring-after(., '#')"/>
-            <sch:assert test="matches(., '[A-Za-z\-]*[0-9]*[_]?[A-Z]{2,3}') or . = 'Somerset-Place-7' or . = 'Unknown'">The @ref attribute
+            <sch:assert test="matches(., '[A-Za-z\-]*[0-9]*[_]?[A-Z]{2,3}') or $pl-id = 'Somerset-Place-7' or $pl-id = 'Unknown' or . = 'Unknown'">The @ref attribute
                 value does not match the ID format in the Placeography</sch:assert>
             <sch:assert test="$pl-id = $pl//tei:place/@xml:id" role="warning">Please confirm that
                 the ID <sch:value-of select="$pl-id"/> is listed in MELP's Placeography</sch:assert>
         </sch:rule>
         <sch:rule context="tei:TEI//tei:title/@ref">
             <sch:let name="wo-id" value="substring-after(., '#')"/>
-            <sch:assert test="matches(., '[A-Z][A-Za-z]{3,4}[1-9][0-9]?') or . = 'Unknown'">The @ref attribute value
+            <sch:assert test="matches(., '[A-Z][A-Za-z]{2,4}[1-9][0-9]?') or $wo-id = 'Unknown'">The @ref attribute value
                 does not match the ID format in the Workography</sch:assert>
             <sch:assert test="$wo-id = $wo//tei:bibl/@xml:id" role="warning">Please confirm that the
                 ID <sch:value-of select="$wo-id"/> is listed in MELP's Workography</sch:assert>
